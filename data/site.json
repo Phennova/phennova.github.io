@@ -87,6 +87,12 @@
           "date": "2026-11-20",
           "type": "update",
           "text": "More work on the roguelite mode: bots now use their abilities, seeking rounds curve toward their target, and I added a laser weapon with its own beam and sound. Legendary upgrade cards now show up later in a match. Still tuning the balance."
+        },
+        {
+          "id": "vf20261130a",
+          "date": "2026-11-30",
+          "type": "update",
+          "text": "Aircraft can now carry extra weapons on their wings, such as rockets and bombs, with new art for them in flight and on the HUD. There's a loadout screen to pick what goes on each wing, a weapon indicator along the bottom of the screen, and bots now carry and use them too. Still early."
         }
       ]
     },

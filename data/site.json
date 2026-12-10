@@ -99,6 +99,12 @@
           "date": "2026-12-07",
           "type": "update",
           "text": "Jets now carry heat-seeking missiles and flares. You can aim the seekers automatically or by hand, missiles show a trail and a warning mark when one is coming at you, and a well-timed turn or flare can dodge them. Bots use them too. Still being tuned."
+        },
+        {
+          "id": "vf20261210a",
+          "date": "2026-12-10",
+          "type": "update",
+          "text": "Missile tuning continues: heat-seekers now lock helicopters from any angle, flares have no cooldown (only your flare count limits you), and a newer missile is tougher to decoy. Bots now turn away and pop flares, and jets break away in close turns."
         }
       ]
     },
